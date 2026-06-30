@@ -1,0 +1,11 @@
+1|Hotel California|Eagles|390|2
+2|Bohemian Rhapsody|Queen|354|0
+3|Imagine|John Lennon|183|0
+4|Stairway to Heaven|Led Zeppelin|482|0
+5|Smells Like Teen Spirit|Nirvana|301|0
+6|Purple Rain|Prince|521|0
+7|Like a Rolling Stone|Bob Dylan|369|0
+8|Yesterday|The Beatles|125|0
+9|Johnny B. Goode|Chuck Berry|162|0
+10|Billie Jean|Michael Jackson|294|0
+11|Test|TestArtist|200|0
